@@ -17,7 +17,7 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   'use strict';
 
-  var PRICE_UPDATED = '2026-11-20';
+  var PRICE_UPDATED = '2026-12-02';
 
   var PRICE_SOURCES = [
     {
@@ -69,7 +69,7 @@
     { id: 'claude-sonnet-4-6', provider: 'Anthropic', name: 'Claude Sonnet 4.6', input: 3.00, cached: 0.30, output: 15.00, status: 'current', note: 'Previous generation, standard rate' },
 
     /* ---- Google ------------------------------------------------------- */
-    { id: 'gemini-4-carbon', provider: 'Google', name: 'Gemini 4 Carbon', input: 2.00, cached: 0.10, output: 10.00, status: 'current', note: 'Launch price until Nov 30, 2026; $4/$20 after' },
+    { id: 'gemini-4-carbon', provider: 'Google', name: 'Gemini 4 Carbon', input: 4.00, cached: 0.20, output: 20.00, status: 'current', note: 'Standard rate ($4/$20 after launch promo)' },
     { id: 'gemini-4-neon', provider: 'Google', name: 'Gemini 4 Neon', input: 3.00, cached: 0.15, output: 15.00, status: 'current', note: 'Frontier knowledge work' },
     { id: 'gemini-4-hydrogen', provider: 'Google', name: 'Gemini 4 Hydrogen', input: 1.50, cached: 0.075, output: 7.50, status: 'current', note: 'Everyday agentic and coding work' },
     { id: 'gemini-3.8-flash', provider: 'Google', name: 'Gemini 3.8 Flash', input: 0.75, cached: 0.075, output: 3.75, status: 'current', note: 'Price doubles on Jan 1, 2027' },

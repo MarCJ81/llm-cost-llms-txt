@@ -29,7 +29,7 @@
     'Calculate a cost': '비용 계산하기',
     'Build an llms.txt': 'llms.txt 만들기',
     'Nothing leaves the tab': '탭 밖으로 나가지 않음',
-    'Prices checked 20 Nov 2026': '가격 확인일 2026년 11월 20일',
+    'Prices checked 2 Dec 2026': '가격 확인일 2026년 12월 2일',
     'Says exactly what it validates': '무엇을 검사하는지 그대로 밝힙니다',
 
     /* ---- workload ---- */
@@ -193,7 +193,7 @@
     'Privacy': '개인정보',
     'llms.txt spec': 'llms.txt 규격',
     'Back to top': '맨 위로',
-    'Prices are published list prices, checked 20 November 2026, and are not an offer. Model names belong to their providers; this page is not affiliated with any of them. Contact:': '가격은 2026년 11월 20일 확인한 공개 정가이며 청약이 아닙니다. 모델 이름은 각 제공사의 것이고 이 페이지는 어느 곳과도 제휴하지 않았습니다. 문의:',
+    'Prices are published list prices, checked 2 December 2026, and are not an offer. Model names belong to their providers; this page is not affiliated with any of them. Contact:': '가격은 2026년 12월 2일 확인한 공개 정가이며 청약이 아닙니다. 모델 이름은 각 제공사의 것이고 이 페이지는 어느 곳과도 제휴하지 않았습니다. 문의:',
 
     /* ---- app.js dynamic ---- */
     'Copy was blocked — select the text and copy it manually.': '복사가 차단되었습니다. 텍스트를 선택해 직접 복사해 주세요.',
